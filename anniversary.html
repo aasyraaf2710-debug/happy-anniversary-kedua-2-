@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our 2nd Anniversary 💗</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg,#ffe0ec,#fff5f8,#ffc6da);
+  color: #9e4165;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100vh;
+  padding: 65px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: rgba(255,255,255,.78);
+  padding: 30px 22px;
+  border-radius: 25px;
+  width: 100%;
+  max-width: 430px;
+  box-shadow: 0 8px 30px #e89ab655;
+  margin: 15px auto;
+}
+
+h1 {
+  font-size: 36px;
+  margin: 15px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 16px;
+  white-space: pre-wrap;
+}
+
+button {
+  background: #ed8eb2;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 13px 25px;
+  margin: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d86b98;
+}
+
+img {
+  width: 100%;
+  border-radius: 18px;
+  margin: 10px 0;
+  object-fit: cover;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.gallery img {
+  height: 180px;
+  margin: 0;
+}
+
+.edit {
+  outline: none;
+  cursor: text;
+  border-bottom: 1px dashed #e99bb9;
+}
+
+.edit:focus {
+  background: #fff0f6;
+}
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  animation: float 6s linear infinite;
+  pointer-events: none;
+  z-index: 10;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+footer {
+  padding: 30px;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<section id="home">
+  <div class="card">
+    <h2>🎀 A SPECIAL DAY 🎀</h2>
+
+    <h1 class="edit">
+      Happy 2nd Anniversary
+    </h1>
+
+    <h2 class="edit">
+      CAYANGG🤍
+    </h2>
+
+    <p class="edit">
+Dua tahun bersama, dan masih banyak lagi kenangan yang kita akan cipta bersama. 
+
+Terima kasih sebab hadir dalam hidup baby. I LOVE YOU! 💗
+    </p>
+
+    <br>
+    <button onclick="showPage('letter')">
+      Open My Letter 💌
+    </button>
+
+    <button onclick="showPage('memories')">
+      Our Memories 📸
+    </button>
+
+    <button onclick="showPage('ending')">
+      One Last Thing 💗
+    </button>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="card">
+    <h1>💌 My Letter</h1>
+
+    <p class="edit">
+To my favourite person,
+
+Happy anniversary cayanggg! 🥺
+
+Tak sangka kan kita dah sampai dua tahun. Terima kasih sebab masih ada dengan caye, terima kasih untuk setiap kenangan, gelak tawa dan segala cerita kita.
+
+caye tahu aku bukan manusia yang sempurna. Kadang-kadang caye ada buat salah, kadang-kadang caye tak pandai nak faham perasaan awak.
+
+Tapi satu benda yang saye nak awak tahu, saye sangat hargai kehadiran awak dalam hidup saye.
+
+Semoga hubungan kita sentiasa dipenuhi kebahagiaan, kesabaran dan kasih sayang.
+
+I LOVE YOU SO MUCH, CAYANGG! 🤍
+    </p>
+
+    <button onclick="showPage('home')">
+      Back Home 🏠
+    </button>
+  </div>
+</section>
+
+<section id="memories">
+  <div class="card">
+    <h1>Our Memories 📸</h1>
+
+    <p class="edit">
+Every picture has a story.
+Every moment has a memory.
+And every memory is special because it's with you. 💗
+    </p>
+
+    <div class="gallery">
+      <img src="gambar1.jpg">
+      <img src="gambar2.jpg">
+      <img src="gambar3.jpg">
+      <img src="gambar4.jpg">
+    </div>
+
+    <p class="edit">
+I hope we create a million more memories together. 🥹
+    </p>
+
+    <button onclick="showPage('home')">
+      Back Home 🏠
+    </button>
+  </div>
+</section>
+
+<section id="ending">
+  <div class="card">
+    <h1 class="edit">
+      Forever Us ♡
+    </h1>
+
+    <h2>14.12.2024 – 14.12.2026</h2>
+
+    <p class="edit">
+2 YEARS TOGETHER! 💗
+
+365 days x 2,
+Countless memories,
+One special person.
+
+Thank you for being my favourite chapter.
+
+I LOVE YOU, CAYANGG🤍
+    </p>
+
+    <h1>🧸💗</h1>
+
+    <button onclick="showPage('home')">
+      Back Home
+    </button>
+  </div>
+</section>
+
+<footer>
+  Made with love ♡
+  <p>14 December 2026</p>
+</footer>
+
+<script>
+
+// NAVIGATION
+function showPage(id) {
+  document.querySelectorAll('section').forEach(section => {
+    section.style.display = 'none';
+  });
+
+  document.getElementById(id).style.display = 'flex';
+  window.scrollTo(0,0);
+}
+
+// FLOATING HEARTS
+function createHeart() {
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.innerHTML = '💗';
+  heart.style.left = Math.random()*100 + 'vw';
+  heart.style.fontSize = (15 + Math.random()*20) + 'px';
+  heart.style.animationDuration = (4 + Math.random()*4) + 's';
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(),8000);
+}
+
+setInterval(createHeart,500);
+
+// EDIT TEXT & SAVE AUTOMATICALLY
+document.querySelectorAll('.edit').forEach((element,index) => {
+  const key = 'anniversary_text_' + index;
+
+  const saved = localStorage.getItem(key);
+
+  if(saved !== null) {
+    element.innerHTML = saved;
+  }
+
+  element.contentEditable = true;
+
+  element.addEventListener('input',() => {
+    localStorage.setItem(key,element.innerHTML);
+  });
+});
+
+// SHOW HOME FIRST
+showPage('home');
+
+</script>
+</body>
+</html>
